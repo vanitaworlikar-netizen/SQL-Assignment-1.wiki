@@ -11,6 +11,19 @@
   •  List employees whose salary is greater than 5000.
 <img width="640" height="386" alt="image" src="https://github.com/user-attachments/assets/4ac792a6-3036-4d40-be73-a0cc51a37be0" />
 
+  •  Find employees who work in department 90.
+<img width="643" height="175" alt="image" src="https://github.com/user-attachments/assets/7fb1c609-00a1-4641-ad4e-03607d114c48" />
+
+  •  Display employees whose job_id is 'MAN'.
+<img width="648" height="385" alt="image" src="https://github.com/user-attachments/assets/4ef19f16-5c2e-4c55-9095-8e609d06b7c1" />
+
+  •  List employees without department .
+<img width="645" height="133" alt="image" src="https://github.com/user-attachments/assets/4c48e18a-5954-4b88-bb57-fad6eaad4b11" />
+
+  •  Show employees with a commission percentage.
+<img width="642" height="386" alt="image" src="https://github.com/user-attachments/assets/fe7bd492-e573-4ae4-8606-fa6999cf070f" />
+
+
 
 
 
