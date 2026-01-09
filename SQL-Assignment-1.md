@@ -50,7 +50,14 @@
  • Show the full name (first + last name) of each employee.
 <img width="645" height="386" alt="image" src="https://github.com/user-attachments/assets/a290318a-2787-41c8-a9c9-8d1fc2df1a74" />
 
+ • List employees where the salary is between 3000 and 6000.
+<img width="647" height="389" alt="image" src="https://github.com/user-attachments/assets/4f28acda-3aa0-4885-a31e-196bc9955069" />
 
+ • Show the employee’s first name who receive a commission.
+<img width="672" height="370" alt="image" src="https://github.com/user-attachments/assets/942619f4-af61-4bc3-ac1a-406171480aa4" />
+
+ • List employees who don’t receive a commission.
+<img width="644" height="389" alt="image" src="https://github.com/user-attachments/assets/a381e515-0697-4bb6-9108-aaa821a77ccb" />
 
 
 
