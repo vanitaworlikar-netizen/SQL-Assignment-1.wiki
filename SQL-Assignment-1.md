@@ -23,7 +23,32 @@
   •  Show employees with a commission percentage.
 <img width="642" height="386" alt="image" src="https://github.com/user-attachments/assets/fe7bd492-e573-4ae4-8606-fa6999cf070f" />
 
+  •  Get employees without a manager.
+<img width="644" height="151" alt="image" src="https://github.com/user-attachments/assets/e4c10871-e0eb-4688-9c09-502bf272b9ff" />
 
+  •   Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total Salary = Salary +HRA-PF
+<img width="641" height="385" alt="image" src="https://github.com/user-attachments/assets/2ceed772-78eb-47e5-bc85-50b7c459944c" />
+
+  •  Select the employees whose last name start with ‘L’.
+<img width="644" height="210" alt="image" src="https://github.com/user-attachments/assets/4b6bf5ce-c1f9-4f79-afff-f8e6b65628a1" />
+
+  •  Select job IDs from employees table.
+<img width="639" height="391" alt="image" src="https://github.com/user-attachments/assets/173fde7a-8240-4fd6-a838-8e14752871d1" />
+
+  •  Find the employees in department 50.
+<img width="641" height="391" alt="image" src="https://github.com/user-attachments/assets/28788a0a-c91d-40bb-b06f-58890914c6d6" />
+
+  •  List employees with first names starting with 'A'.
+<img width="640" height="387" alt="image" src="https://github.com/user-attachments/assets/2322cb6c-fff4-47b8-9897-389454089567" />
+
+ •  Find employees whose names contain the letter 'e'.
+<img width="642" height="391" alt="image" src="https://github.com/user-attachments/assets/0452b5f5-97cb-4cef-8720-587c1dcd79e0" />
+
+ • Display employees having First Name start with ‘P’ and working in department 80.
+<img width="646" height="166" alt="image" src="https://github.com/user-attachments/assets/01dc63f8-76bf-4794-988b-293b53017022" />
+
+ • Show the full name (first + last name) of each employee.
+<img width="645" height="386" alt="image" src="https://github.com/user-attachments/assets/a290318a-2787-41c8-a9c9-8d1fc2df1a74" />
 
 
 
